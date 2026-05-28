@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orchestrate the Future | AI Agent 協作系統</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob"></div>
+        <div class="blob"></div>
+        <div class="blob"></div>
+    </div>
+
+    <header>
+        <h1>Orchestrate the Future.</h1>
+        <p>從一問一答，到多 Agent 協奏曲。</p>
+    </header>
+
+    <main>
+        <section id="pain-point-calculator">
+            <h2>痛點工時計算器</h2>
+            <div class="card">
+                <input type="range" id="work-slider" min="1" max="100" value="20">
+                <p id="calculator-result">預估浪費時間：<span>20</span> 小時/週</p>
+            </div>
+        </section>
+
+        <section id="simulator-core">
+            <h2>工作流模擬器</h2>
+            <div class="simulator-container">
+                <div id="graph-topology">
+                    <!-- SVG lines/nodes will be injected here -->
+                </div>
+                <div class="controls">
+                    <button id="start-btn">開始模擬</button>
+                </div>
+                <div id="live-console" class="glass-card">
+                    <h3>🧠 思考歷程</h3>
+                    <div class="console-output"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <section id="architecture-disclosure">
+            <h2>系統設計架構</h2>
+            <div class="code-block-container">
+                <pre><code>// System Architecture Structure...</code></pre>
+                <button class="copy-btn">一鍵複製</button>
+            </div>
+            <a href="https://grenade.tw/blog/claude-skills-github-2026/" target="_blank">Skill 學習資源</a>
+        </section>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
